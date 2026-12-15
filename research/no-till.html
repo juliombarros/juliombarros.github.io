@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>No-Till Expansion and Dry-Season Burned Area in Brazil · Julio M Barros</title>
+  <meta name="description" content="No-till farming and dry-season fire across 5,533 Brazilian municipalities: working paper and interactive figures.">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script src="../assets/js/lib.js" defer></script>
+  <script src="../assets/js/notill.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../">Julio M Barros</a>
+      <nav class="nav" aria-label="Main">
+        <a href="../#research" aria-current="page">Research</a>
+        <a href="../#publications">Publications</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <p class="crumb"><a href="../#research">← Working papers</a></p>
+
+    <header class="paper-head">
+      <p class="eyebrow">Working paper · 2026</p>
+      <h1>No-Till Expansion and Dry-Season Burned Area in Brazil</h1>
+      <p class="byline">Arthur Amorim Bragança and Julio M Barros · World Bank, Office of the Chief Economist for Latin America and the Caribbean</p>
+      <p class="links"><a class="btn primary" href="https://1drv.ms/b/c/d9864979bd4549cf/IQBjlLoJQYdBRbw4ePb_2uNFAX2EDTYXWp-s_mQATiPL5H0?e=oJAyyU">Read the paper (PDF)</a></p>
+    </header>
+
+    <section class="abstract prose" aria-labelledby="h-abs">
+      <h2 id="h-abs">Abstract</h2>
+      <p>Fire is the cheapest way to clear crop residue and renew pasture in the tropics, and most of it happens in the dry season. We ask whether the spread of no-till farming, which keeps residue on the soil instead of burning or ploughing it in, changed when and how much land burns. Between the 2006 and 2017 Brazilian Agricultural Censuses, the area under no-till rose from 17.8 to 32.3 million hectares. We relate the change in each municipality’s no-till share to the change in satellite burned area between 2006 and 2017, calendar month by calendar month, with municipality and month fixed effects. Scaled to a rise of 0.10 in the no-till share, the change at the 90th percentile, the estimates imply 18.4 percent less May–September burned area in MODIS data and 22.4 percent less in GFED5, relative to the rest of the year in the same municipality. The decline is concentrated in August and September, the peak of the fire season. Surface concentrations of fine particulates (PM<sub>2.5</sub>), black carbon and organic carbon fall over the same months, by 7 to 12 percent of their dry-season levels.</p>
+    </section>
+    <p class="caveat">Working-paper results; they may change. The views are the authors’ and do not necessarily represent those of the World Bank.</p>
+
+    <div class="stats" role="list">
+      <div class="stat" role="listitem">
+        <p class="label">Area under no-till</p>
+        <p class="value">17.8 → 32.3<small>Mha</small></p>
+        <p class="note">Brazilian Agricultural Censuses of 2006 and 2017.</p>
+      </div>
+      <div class="stat" role="listitem">
+        <p class="label">May–September burned area, MODIS</p>
+        <p class="value">−18.4%</p>
+        <p class="note">For a 10-point rise in the no-till share, relative to the rest of the year.</p>
+      </div>
+      <div class="stat" role="listitem">
+        <p class="label">May–September burned area, GFED5</p>
+        <p class="value">−22.4%</p>
+        <p class="note">Same scaling. PM<sub>2.5</sub>, black and organic carbon fall 7 to 12% of dry-season levels.</p>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-1">
+      <div class="fig-head">
+        <div>
+          <p class="num">Figure 1</p>
+          <h2>No-till expanded most in the Cerrado soybean frontier and in the South</h2>
+          <p class="sub">Each dot is one of 5,533 municipalities. Hover for its change.</p>
+        </div>
+      </div>
+      <div data-viz="notill-map"></div>
+      <p class="fig-notes"><b>Notes.</b> Change in the share of agricultural establishment area under no-till between the 2006 and 2017 Brazilian Agricultural Censuses (IBGE), in percentage points. Dots sit at municipal centroids, with area proportional to 2017 establishment area. Albers equal-area projection.</p>
+    </figure>
+
+    <figure class="fig" id="fig-2">
+      <div class="fig-head">
+        <div>
+          <p class="num">Figure 2</p>
+          <h2>Burned area falls in the dry season where no-till expanded more</h2>
+          <p class="sub">Change in each calendar month, relative to December, for a 10-point rise in the no-till share. Switch outcomes to see air pollution follow the same calendar.</p>
+        </div>
+      </div>
+      <div data-viz="notill-monthly"></div>
+      <p class="fig-notes"><b>Notes.</b> Coefficients β<sub>k</sub> from the paper’s main equation multiplied by 0.10, the implied effect of a change at the 90th percentile of the no-till share. The dependent variable is the change in each municipality’s mean monthly outcome between 2005–07 and 2016–18, with municipality and calendar-month fixed effects; December is the reference month. Burned area from MODIS MCD64A1 and GFED5; PM<sub>2.5</sub> from the MERRA-2 aerosol reanalysis. Whiskers are 95% confidence intervals; the shaded band is the May–September dry season.</p>
+    </figure>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Julio M Barros. Figures come from a working paper and may change.</p>
+      <p><a href="../">Home</a></p>
+    </div>
+  </footer>
+</body>
+</html>

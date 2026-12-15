@@ -1,0 +1,5 @@
+# local build scripts (read private project folders; not part of the site)
+_tools/
+.DS_Store
+Thumbs.db
+desktop.ini

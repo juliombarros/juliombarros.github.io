@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Earth, Wind and Fire · Julio M Barros</title>
+  <meta name="description" content="Health outcomes of long-range PM2.5 transport from Amazon fires: working paper and interactive smoke-trajectory map.">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script src="../assets/js/lib.js" defer></script>
+  <script src="../assets/js/smoke.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../">Julio M Barros</a>
+      <nav class="nav" aria-label="Main">
+        <a href="../#research" aria-current="page">Research</a>
+        <a href="../#publications">Publications</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <p class="crumb"><a href="../#research">← Working papers</a></p>
+
+    <header class="paper-head">
+      <p class="eyebrow">Working paper · Submitted, 2026</p>
+      <h1>Earth, Wind and Fire: Health Outcomes of Long-Range PM<sub>2.5</sub> Transport from Amazon&nbsp;Fires</h1>
+      <p class="byline">Julio M Barros, Guilherme Jardim and Akiva Rube · advised by Wolfram Schlenker</p>
+      <p class="links"><a class="btn primary" href="https://1drv.ms/b/c/d9864979bd4549cf/IQC79S-TnlakS460xlwS2TPuAQ-7tpPyenM0u5ZcptX0Q_8?e=Jb0SFP">Read the paper (PDF)</a></p>
+    </header>
+
+    <section class="abstract prose" aria-labelledby="h-abs">
+      <h2 id="h-abs">Abstract</h2>
+      <p>Human-caused fires in the Amazon are a major source of fine-particulate pollution. We ask whether it reaches Brazil’s South and Southeast, more than 1,000&nbsp;km downwind, and harms health there. An atmospheric-transport model traces fire emissions to their destinations and condenses them into a single fire-attributable PM<sub>2.5</sub> index. Ground monitors confirm the index captures real airborne particulate: a one-standard-deviation rise in predicted exposure lifts measured PM<sub>2.5</sub> by 0.055 and PM<sub>10</sub> by 0.030 standard deviations, while pollutants unrelated to fire register nothing. That exposure produces an acute respiratory response. Admissions rise about half a percent per standard deviation, concentrated on the dry days when rain does not scavenge the plume, with clean placebos.</p>
+    </section>
+
+    <div class="stats" role="list">
+      <div class="stat" role="listitem">
+        <p class="label">Measured PM<sub>2.5</sub>, per SD of predicted exposure</p>
+        <p class="value">+0.055<small>SD</small></p>
+        <p class="note">Ground monitors; PM<sub>10</sub> rises 0.030 SD, and pollutants unrelated to fire do not move.</p>
+      </div>
+      <div class="stat" role="listitem">
+        <p class="label">Respiratory hospital admissions</p>
+        <p class="value">≈ +0.5%</p>
+        <p class="note">Per standard deviation of fire-attributable exposure, concentrated on dry days.</p>
+      </div>
+      <div class="stat" role="listitem">
+        <p class="label">Distance from the fires</p>
+        <p class="value">&gt; 1,000<small>km</small></p>
+        <p class="note">From the Amazon to the South and Southeast, where most Brazilians live.</p>
+      </div>
+    </div>
+
+    <section class="method" aria-label="How the exposure index is built">
+      <div><b>Fire detections</b>MODIS active fires in the Legal Amazon, matched to MERRA-2 black- and organic-carbon loads; transport is modelled for the highest-emission detections.</div>
+      <div><b>Atmospheric transport</b>NOAA’s HYSPLIT model releases an air parcel at each fire and follows it for fourteen days on GDAS meteorology.</div>
+      <div><b>Exposure index</b>Parcels are assigned to the municipalities they cross below a 2&nbsp;km boundary layer, decaying with a 24-hour half-life.</div>
+      <div><b>Health</b>The index is compared with daily hospital admissions (DATASUS) in the South and Southeast, with placebo outcomes and placebo timing.</div>
+    </section>
+
+    <figure class="fig" id="fig-1">
+      <div class="fig-head">
+        <div>
+          <p class="num">Figure 1</p>
+          <h2>Where the smoke went, August to November 2019</h2>
+          <p class="sub">Press play, or drag along the timeline to move through the fire season. Bars count high-emission fire detections each day; the orange part are those whose air parcel later crosses the South or Southeast.</p>
+        </div>
+      </div>
+      <div class="night" data-viz="smoke-full"></div>
+      <p class="fig-notes"><b>Notes.</b> Forward trajectories from NOAA’s HYSPLIT model with GDAS1 meteorology, released at 30&nbsp;m and followed for fourteen days, from each MODIS fire detection in the Legal Amazon whose MERRA-2 black-carbon or organic-carbon load is in the top 10% of that year’s detections: 29,466 detections between 1 August and 15 November 2019. Days with no bar had no detection above that cut-off. The map draws a 10% random sample within each day (2,953 trajectories), smoothed from 3-hourly positions; the bars count every detection. Orange marks a parcel that crosses a South or Southeast state (SP, RJ, MG, ES, PR, SC, RS) below 2&nbsp;km, the boundary-layer cut-off used in the paper; fainter segments are above 2&nbsp;km. Each trail shows the last thirty hours of travel. Albers equal-area projection.</p>
+    </figure>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Julio M Barros. Figures come from a working paper and may change.</p>
+      <p><a href="../">Home</a></p>
+    </div>
+  </footer>
+</body>
+</html>

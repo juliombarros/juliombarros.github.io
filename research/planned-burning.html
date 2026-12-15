@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Integrated Fire Management using Planned Burning · Julio M Barros</title>
+  <meta name="description" content="Planned burning and burned area in eight Cerrado protected areas: working paper and interactive figures.">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script src="../assets/js/lib.js" defer></script>
+  <script src="../assets/js/pmif.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../">Julio M Barros</a>
+      <nav class="nav" aria-label="Main">
+        <a href="../#research" aria-current="page">Research</a>
+        <a href="../#publications">Publications</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <p class="crumb"><a href="../#research">← Working papers</a></p>
+
+    <header class="paper-head">
+      <p class="eyebrow">Working paper · 2026</p>
+      <h1>Integrated Fire Management using Planned Burning</h1>
+      <p class="byline">Arthur Amorim Bragança, Mariana Conte Grand and Julio M Barros · World Bank, Office of the Chief Economist for Latin America and the Caribbean</p>
+      <p class="links"><a class="btn primary" href="https://1drv.ms/b/c/d9864979bd4549cf/IQCVSSiptOXUR74X9EuibDnrAQgRoOp6dAsB5_TXr9EInEo?e=Tm6AqC">Read the paper (PDF)</a></p>
+    </header>
+
+    <section class="abstract prose" aria-labelledby="h-sum">
+      <h2 id="h-sum">Summary</h2>
+      <p>Under Brazil’s Integrated Fire Management programme (PMIF), reserve crews apply low-intensity fire early in the dry season, while fuel is still damp and fires stay small, so that less fuel remains when conditions turn dangerous later in the year. We estimate the effect on burned area in eight federal protected areas of the Cerrado that adopted planned burning between 2014 and 2020, with a staggered difference-in-differences design on MODIS burned-area cells and an augmented synthetic control for each reserve. Adoption lowers the annual probability that a cell burns by 9.3 percentage points, against a pre-adoption mean of 19.5, a reduction of about 48 percent. Three quarters of the effect falls in the late dry season, when fire is most destructive: planned burning reschedules fire rather than suppressing it.</p>
+    </section>
+    <p class="caveat">Working-paper results; they may change. The views are the authors’ and do not necessarily represent those of the World Bank.</p>
+
+    <div class="stats" role="list">
+      <div class="stat" role="listitem">
+        <p class="label">Annual probability a cell burns</p>
+        <p class="value">−9.28<small>pp</small></p>
+        <p class="note">SE 1.32. Pre-adoption mean 19.46&nbsp;pp, so about −48%.</p>
+      </div>
+      <div class="stat" role="listitem">
+        <p class="label">Late dry season, August to October</p>
+        <p class="value">−7.14<small>pp</small></p>
+        <p class="note">From a base of 16.05%, about −44%; three quarters of the full-year effect.</p>
+      </div>
+      <div class="stat" role="listitem">
+        <p class="label">Burning averted across the eight reserves</p>
+        <p class="value">≈ 9,640<small>km²</small></p>
+        <p class="note">Over five years; 95% CI 6,390 to 12,890&nbsp;km². A back-of-the-envelope scaling of the average effect.</p>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-1">
+      <div class="fig-head">
+        <div>
+          <p class="num">Figure 1</p>
+          <h2>Eight adopters and thirty comparison reserves</h2>
+          <p class="sub">Federal protected areas in the main design. Hover for names; select an adopter to open its synthetic control below.</p>
+        </div>
+      </div>
+      <div data-viz="pmif-map"></div>
+      <p class="fig-notes"><b>Notes.</b> Adopters are numbered by the year planned burning began under the reserve’s PMIF plan. Comparison reserves are federal units that never adopted, with a 2001–2010 MODIS MCD64A1 burned share of at least 0.75 percentage points a year. Reserve boundaries from ICMBio; biome boundaries from IBGE (2019). Albers equal-area projection.</p>
+    </figure>
+
+    <figure class="fig" id="fig-2">
+      <div class="fig-head">
+        <div>
+          <p class="num">Figure 2</p>
+          <h2>Burned area falls after adoption, and the fall is concentrated in the late season</h2>
+          <p class="sub">Change in the annual probability that a 500&nbsp;m MODIS cell burns, in percentage points, by years since adoption. Hover a year for the estimate and its interval.</p>
+        </div>
+      </div>
+      <div data-viz="pmif-es"></div>
+      <p class="fig-notes"><b>Notes.</b> Callaway–Sant’Anna doubly robust estimator on the MODIS MCD64A1 cell burn indicator; 8 treated reserves and 30 never-adopting comparison reserves; no anticipation. Group-time effects are aggregated to event time over −5 to +5, with year −1 as the reference. Whiskers are pointwise 95% intervals, t(7)&nbsp;×&nbsp;SE, clustered on the reserve, with standard errors from a wild cluster bootstrap (1,000 draws). Panel headings give the aggregate effect with its standard error. *** p&nbsp;&lt;&nbsp;0.01, ** p&nbsp;&lt;&nbsp;0.05, * p&nbsp;&lt;&nbsp;0.10.</p>
+    </figure>
+
+    <figure class="fig" id="fig-3">
+      <div class="fig-head">
+        <div>
+          <p class="num">Figure 3</p>
+          <h2>Each reserve against its synthetic counterfactual</h2>
+          <p class="sub">Burned area as a percentage of reserve area, MODIS MCD64A1, 2001–2024. Choose a reserve on the right; hover the chart for yearly values.</p>
+        </div>
+      </div>
+      <div data-viz="pmif-sc"></div>
+      <p class="fig-notes"><b>Notes.</b> Augmented synthetic control (Ben-Michael, Feller and Rothstein 2021) with a ridge penalty chosen by cross-validation, a unit fixed effect and four structural covariates (reserve area, elevation, NDVI and temperature). Donors are never-adopting reserves, 140 to 144 per reserve. The outcome is total burned area, not netted of planned burns, which are part of observed burning; this makes the gap conservative. The curves through the annual values are a monotone reading aid. The in-space placebo p ranks the reserve’s post- to pre-adoption MSPE ratio among its donors’; no other inference is attached to a single-reserve fit. Unlike Figure 2, each reserve carries equal weight and there is no seasonal split.</p>
+    </figure>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Julio M Barros. Figures come from a working paper and may change.</p>
+      <p><a href="../">Home</a></p>
+    </div>
+  </footer>
+</body>
+</html>

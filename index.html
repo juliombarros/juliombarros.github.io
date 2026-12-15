@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" data-root="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Julio M Barros · Environmental economics</title>
+  <meta name="description" content="Julio M Barros is an economist working on fire, land use and air pollution in Brazil. Research, working papers and interactive figures.">
+  <meta property="og:title" content="Julio M Barros · Environmental economics">
+  <meta property="og:description" content="Research on fire, land use and air pollution in Brazil, with interactive figures.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/portrait@2x.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/lib.js" defer></script>
+  <script src="assets/js/smoke.js" defer></script>
+  <script src="assets/js/pmif.js" defer></script>
+  <script src="assets/js/notill.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./">Julio M Barros</a>
+      <nav class="nav" aria-label="Main">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="contact">
+      <div class="wrap">
+        <div>
+          <h1 class="sr-only">Julio M Barros</h1>
+          <p class="lede">I study fire in Brazil: what drives it, how far its smoke travels, and which policies reduce it.</p>
+          <p class="bio">I am a consultant at the World Bank’s Office of the Chief Economist for Latin America and the Caribbean, where I evaluate Brazil’s federal fire-management programmes with satellite data and causal-inference methods. Before that I was a pre-doctoral fellow at the Paris School of Economics and J-PAL, working with Karen Macours, and an analyst at the Climate Policy Initiative in Rio de Janeiro. I hold an MPA in Energy &amp; Environment, Data Analysis and Quantitative Analysis from Columbia University, and a BS in Economics from PUC-Rio. I am a Lemann and Estudar Fellow.</p>
+          <ul class="interests" aria-label="Research interests">
+            <li>Environmental economics</li>
+            <li>Fire, land use and agriculture</li>
+            <li>Air pollution and health</li>
+            <li>Policy evaluation</li>
+          </ul>
+          <p class="contact">
+            <a data-mail="meirjulio|gmail.com" href="#contact">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3.5h13v9h-13z M1.5 3.5l6.5 5 6.5-5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+              <span data-mail-text>meirjulio [at] gmail.com</span>
+            </a>
+            <a href="https://github.com/juliombarros">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>GitHub</span>
+            </a>
+          </p>
+        </div>
+        <figure class="portrait">
+          <img src="assets/img/portrait.jpg" srcset="assets/img/portrait.jpg 1x, assets/img/portrait@2x.jpg 2x"
+               width="480" height="600" alt="Portrait of Julio M Barros">
+        </figure>
+      </div>
+    </section>
+
+    <section class="feature" aria-labelledby="feature-title">
+      <div class="stage" data-viz="smoke-ambient" role="img"
+           aria-label="Animated map: air-parcel trajectories from Amazon fires in 2019 drifting south over Brazil"></div>
+      <div class="hud" aria-hidden="true">
+        <div class="wrap"><span class="hud-date">August 2019</span><span>HYSPLIT forward trajectories · 10% sample</span></div>
+      </div>
+      <div class="overlay">
+        <div class="wrap">
+          <div>
+            <p class="eyebrow">From the working paper <i>Earth, Wind and Fire</i></p>
+            <h2 id="feature-title">Smoke from Amazon fires reaches Brazil’s South and Southeast, more than 1,000&nbsp;km downwind.</h2>
+            <p>Each line follows an air parcel released by a high-emission fire, for up to fourteen days. Orange parcels cross the South or Southeast in the lowest two kilometres of the atmosphere.</p>
+          </div>
+          <a class="cta" href="research/earth-wind-fire.html">Explore the figure →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="research" aria-labelledby="h-research">
+      <div class="wrap">
+        <div class="section-head"><h2 id="h-research">Working papers</h2><span class="aside">Each paper has a page of interactive figures</span></div>
+
+        <article class="paper">
+          <div>
+            <h3><a href="research/earth-wind-fire.html">Earth, Wind and Fire: Health Outcomes of Long-Range PM<sub>2.5</sub> Transport from Amazon Fires</a></h3>
+            <p class="meta">with Guilherme Jardim and Akiva Rube · advised by Wolfram Schlenker · <span class="status">Submitted, 2026</span></p>
+            <p class="summary">An atmospheric-transport model traces Amazon fire emissions to municipalities more than 1,000&nbsp;km downwind. Ground monitors confirm the predicted exposure is real particulate, and respiratory hospital admissions rise about half a percent per standard deviation, concentrated on dry days.</p>
+            <p class="links">
+              <a class="btn primary" href="research/earth-wind-fire.html">Interactive figures</a>
+              <a class="btn" href="https://1drv.ms/b/c/d9864979bd4549cf/IQC79S-TnlakS460xlwS2TPuAQ-7tpPyenM0u5ZcptX0Q_8?e=Jb0SFP">Paper (PDF)</a>
+            </p>
+          </div>
+          <figure class="thumb dark">
+            <a href="research/earth-wind-fire.html" aria-label="Open the figures for Earth, Wind and Fire">
+              <div class="mini" data-viz="smoke-still"></div>
+              <figcaption>Smoke trajectories, mid-September 2019</figcaption>
+            </a>
+          </figure>
+        </article>
+
+        <article class="paper">
+          <div>
+            <h3><a href="research/planned-burning.html">Integrated Fire Management using Planned Burning</a></h3>
+            <p class="meta">with Arthur Amorim Bragança and Mariana Conte Grand · <span class="status">Working paper, 2026</span></p>
+            <p class="summary">Across eight Cerrado protected areas, adopting planned burning under Brazil’s Integrated Fire Management programme lowers the annual probability that a cell burns by 9.3 percentage points, about half the pre-adoption rate. Three quarters of the effect falls in the late dry season: planned burning reschedules fire rather than suppressing it.</p>
+            <p class="links">
+              <a class="btn primary" href="research/planned-burning.html">Interactive figures</a>
+              <a class="btn" href="https://1drv.ms/b/c/d9864979bd4549cf/IQCVSSiptOXUR74X9EuibDnrAQgRoOp6dAsB5_TXr9EInEo?e=Tm6AqC">Paper (PDF)</a>
+            </p>
+          </div>
+          <figure class="thumb">
+            <a href="research/planned-burning.html" aria-label="Open the figures for Integrated Fire Management using Planned Burning">
+              <div class="mini" data-viz="pmif-mini"></div>
+              <figcaption>Event study: burned area before and after adoption</figcaption>
+            </a>
+          </figure>
+        </article>
+
+        <article class="paper">
+          <div>
+            <h3><a href="research/no-till.html">No-Till Expansion and Dry-Season Burned Area in Brazil</a></h3>
+            <p class="meta">with Arthur Amorim Bragança · <span class="status">Working paper, 2026</span></p>
+            <p class="summary">Between the 2006 and 2017 Agricultural Censuses, the area under no-till farming rose from 17.8 to 32.3 million hectares. Where it expanded more, dry-season burned area fell: a 10-point rise in the no-till share goes with 18 to 22 percent less May–September burning, and lower PM<sub>2.5</sub> in the same months.</p>
+            <p class="links">
+              <a class="btn primary" href="research/no-till.html">Interactive figures</a>
+              <a class="btn" href="https://1drv.ms/b/c/d9864979bd4549cf/IQBjlLoJQYdBRbw4ePb_2uNFAX2EDTYXWp-s_mQATiPL5H0?e=oJAyyU">Paper (PDF)</a>
+            </p>
+          </div>
+          <figure class="thumb">
+            <a href="research/no-till.html" aria-label="Open the figures for No-Till Expansion and Dry-Season Burned Area in Brazil">
+              <div class="mini" data-viz="notill-mini"></div>
+              <figcaption>Change in burned area by calendar month</figcaption>
+            </a>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="publications" aria-labelledby="h-pubs">
+      <div class="wrap">
+        <div class="section-head"><h2 id="h-pubs">Publications</h2></div>
+        <ul class="entries">
+          <li>
+            <p class="title"><a href="https://iaes.cgiar.org/sites/default/files/pdf/Uganda%20Report_2025_10_JUN_DEF.pdf">SPIA Uganda Report 2025: Agricultural Diversity Under Stress</a></p>
+            <p class="meta">with J. Ilukor, E. Letaa, A. Khanal, L. Taye, D. Gimode, G. Ponzini, G. Asea, V. Ssennono, J. Stevenson, T. Lybbert and K. Macours · <span class="venue">CGIAR Standing Panel on Impact Assessment</span>, 2025</p>
+          </li>
+          <li>
+            <p class="title"><a href="https://iopscience.iop.org/article/10.1088/1748-9326/ac018e">Greenhouse Gas Emissions from Food Systems: Building the Evidence Base</a></p>
+            <p class="meta">with F. N. Tubiello, C. Rosenzweig et al. · <span class="venue">Environmental Research Letters</span> 16(6): 065007, 2021</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="writing" aria-labelledby="h-writing">
+      <div class="wrap">
+        <div class="section-head"><h2 id="h-writing">Other writing</h2></div>
+        <ul class="entries">
+          <li>
+            <p class="title"><a href="https://iaes.cgiar.org/spia/news/appropriate-technology-revisited">Appropriate Technology, Revisited</a></p>
+            <p class="meta">Blog post · <span class="venue">CGIAR Standing Panel on Impact Assessment</span>, 2022</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Julio M Barros. Views expressed here are my own and do not represent those of the World Bank. Figures come from working papers and may change.</p>
+      <p><a href="https://github.com/juliombarros">GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>
